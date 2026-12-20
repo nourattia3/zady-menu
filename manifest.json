@@ -1,0 +1,19 @@
+{
+  "name": "منيو مطعم زادي - سبت العلاية",
+  "short_name": "Zady Menu",
+  "description": "المنيو الرقمي لمطعم زادي بسبت العلاية",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#faf7f2",
+  "theme_color": "#7c1d18",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="110" fill="#7c1d18"/>
+  <circle cx="256" cy="256" r="195" fill="none" stroke="#d4a03a" stroke-width="14"/>
+  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#ffffff" font-family="Cairo, Arial, sans-serif" font-size="132" font-weight="900">Zady</text>
+</svg>
